@@ -5,14 +5,14 @@
     "": {
       "name": "flisk-restaurant-example",
       "devDependencies": {
-        "@flisk-sh/flisk": "1.4.75",
+        "@flisk-sh/flisk": "1.4.78",
       },
     },
     "services/guest/reservation-api": {
       "name": "reservation-api",
       "version": "1.0.0",
       "dependencies": {
-        "hono": "^4.13.22",
+        "hono": "^4.13.23",
       },
       "devDependencies": {
         "@types/bun": "latest",
@@ -57,7 +57,7 @@
       "name": "kitchen-api",
       "version": "1.0.0",
       "dependencies": {
-        "hono": "^4.13.22",
+        "hono": "^4.13.23",
       },
       "devDependencies": {
         "@types/bun": "latest",
@@ -98,7 +98,7 @@
       "name": "menu-api",
       "version": "1.0.0",
       "dependencies": {
-        "hono": "^4.13.22",
+        "hono": "^4.13.23",
       },
       "devDependencies": {
         "@types/bun": "latest",
@@ -210,7 +210,7 @@
 
     "@esbuild/win32-x64": ["@esbuild/win32-x64@0.25.12", "", { "os": "win32", "cpu": "x64" }, "sha512-alJC0uCZpTFrSL0CCDjcgleBXPnCrEAhTBILpeAp7M/OFgoqtAetfBzX0xM00MUsVVPpVjlPuMbREqnZCXaTnA=="],
 
-    "@flisk-sh/flisk": ["@flisk-sh/flisk@1.4.75", "", { "dependencies": { "commander": "^15.0.0" }, "bin": { "flisk": "cli/bin/flisk.js" } }, "sha512-3aIdfzYZ8FbgVtpXyBsxMvSqPjysVDY6Sp5EEGkthIetvnclBIoe3awJLbYRF6Ti1M1IxDxDCWKWoBXXZKrBiw=="],
+    "@flisk-sh/flisk": ["@flisk-sh/flisk@1.4.78", "", { "dependencies": { "commander": "^15.0.0" }, "bin": { "flisk": "cli/bin/flisk.js" } }, "sha512-kkHkwdxz92hTuI8f8yYgaz9cXWhjETHZ/23iAzifQRsiHgikw9iWqGTKE00F6wNOjgASmK+/Dai0myuYrXieQw=="],
 
     "@gsap/react": ["@gsap/react@2.1.2", "", { "peerDependencies": { "gsap": "^3.12.5", "react": ">=17" } }, "sha512-JqliybO1837UcgH2hVOM4VO+38APk3ECNrsuSM4MuXp+rbf+/2IG2K1YJiqfTcXQHH7XlA0m3ykniFYstfq0Iw=="],
 
@@ -570,7 +570,7 @@
 
     "gsap": ["gsap@3.15.1", "", {}, "sha512-63yjWRFWj3QRP1UOuD8kcidCcy3nxb1mMRpwHr/xJRvPfm9GtWOXFAYUiL0ro1fgPq2nY53LR+98pAgy9BumBg=="],
 
-    "hono": ["hono@4.13.22", "", {}, "sha512-wncKd5/40Pj8grx0RZ2fgNIicFEmVFwIHT5UFLTnphR8I6AQWFf9c2JoM6ZJ9g8y4pMzg3sNlCVNe0m2Yclg0Q=="],
+    "hono": ["hono@4.13.23", "", {}, "sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg=="],
 
     "iconv-lite": ["iconv-lite@0.7.3", "", { "dependencies": { "safer-buffer": ">= 2.1.2 < 3.0.0" } }, "sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ=="],
 
