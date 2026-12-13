@@ -10,11 +10,11 @@
         "typecheck": "tsc --noEmit"
     },
     "dependencies": {
-        "hono": "^4.13.23"
+        "hono": "^4.13.24"
     },
     "devDependencies": {
         "@types/bun": "latest",
-        "@types/node": "^22.20.7",
+        "@types/node": "^22.20.8",
         "typescript": "^5.7.2"
     }
 }
