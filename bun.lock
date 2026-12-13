@@ -5,18 +5,18 @@
     "": {
       "name": "flisk-restaurant-example",
       "devDependencies": {
-        "@flisk-sh/flisk": "1.4.78",
+        "@flisk-sh/flisk": "1.4.83",
       },
     },
     "services/guest/reservation-api": {
       "name": "reservation-api",
       "version": "1.0.0",
       "dependencies": {
-        "hono": "^4.13.23",
+        "hono": "^4.13.24",
       },
       "devDependencies": {
         "@types/bun": "latest",
-        "@types/node": "^22.20.7",
+        "@types/node": "^22.20.8",
         "typescript": "^5.7.2",
       },
     },
@@ -31,7 +31,7 @@
       },
       "devDependencies": {
         "@types/bun": "latest",
-        "@types/node": "^22.20.7",
+        "@types/node": "^22.20.8",
         "@types/react": "^18.3.18",
         "@types/react-dom": "^18.3.5",
         "@vitejs/plugin-react": "^4.7.0",
@@ -48,7 +48,7 @@
       },
       "devDependencies": {
         "@types/bun": "latest",
-        "@types/node": "^22.20.7",
+        "@types/node": "^22.20.8",
         "prisma": "^7.5.0",
         "typescript": "^5.7.2",
       },
@@ -57,11 +57,11 @@
       "name": "kitchen-api",
       "version": "1.0.0",
       "dependencies": {
-        "hono": "^4.13.23",
+        "hono": "^4.13.24",
       },
       "devDependencies": {
         "@types/bun": "latest",
-        "@types/node": "^22.20.7",
+        "@types/node": "^22.20.8",
         "typescript": "^5.7.2",
       },
     },
@@ -70,7 +70,7 @@
       "version": "1.0.0",
       "devDependencies": {
         "@types/bun": "latest",
-        "@types/node": "^22.20.7",
+        "@types/node": "^22.20.8",
         "typescript": "^5.7.2",
       },
     },
@@ -85,7 +85,7 @@
       },
       "devDependencies": {
         "@types/bun": "latest",
-        "@types/node": "^22.20.7",
+        "@types/node": "^22.20.8",
         "@types/react": "^18.3.18",
         "@types/react-dom": "^18.3.5",
         "@vitejs/plugin-react": "^4.7.0",
@@ -98,11 +98,11 @@
       "name": "menu-api",
       "version": "1.0.0",
       "dependencies": {
-        "hono": "^4.13.23",
+        "hono": "^4.13.24",
       },
       "devDependencies": {
         "@types/bun": "latest",
-        "@types/node": "^22.20.7",
+        "@types/node": "^22.20.8",
         "typescript": "^5.7.2",
       },
     },
@@ -210,7 +210,7 @@
 
     "@esbuild/win32-x64": ["@esbuild/win32-x64@0.25.12", "", { "os": "win32", "cpu": "x64" }, "sha512-alJC0uCZpTFrSL0CCDjcgleBXPnCrEAhTBILpeAp7M/OFgoqtAetfBzX0xM00MUsVVPpVjlPuMbREqnZCXaTnA=="],
 
-    "@flisk-sh/flisk": ["@flisk-sh/flisk@1.4.78", "", { "dependencies": { "commander": "^15.0.0" }, "bin": { "flisk": "cli/bin/flisk.js" } }, "sha512-kkHkwdxz92hTuI8f8yYgaz9cXWhjETHZ/23iAzifQRsiHgikw9iWqGTKE00F6wNOjgASmK+/Dai0myuYrXieQw=="],
+    "@flisk-sh/flisk": ["@flisk-sh/flisk@1.4.83", "", { "dependencies": { "commander": "^15.0.0" }, "bin": { "flisk": "cli/bin/flisk.js" } }, "sha512-/NzVoHFYJE6YoLVZAEj8xR1zrA/0aE3pnF1GD9H96pkWqfymElvo4PqNyNheBD7n3qfNKwpb1pBWqTbUIR0+yg=="],
 
     "@gsap/react": ["@gsap/react@2.1.2", "", { "peerDependencies": { "gsap": "^3.12.5", "react": ">=17" } }, "sha512-JqliybO1837UcgH2hVOM4VO+38APk3ECNrsuSM4MuXp+rbf+/2IG2K1YJiqfTcXQHH7XlA0m3ykniFYstfq0Iw=="],
 
@@ -400,7 +400,7 @@
 
     "@types/lodash": ["@types/lodash@4.17.27", "", {}, "sha512-VenMRv/eKNrspX9v3H4dbmjsrnCOYdYBG3kxXKk3dG6X+urBGcj2Prww3xw1U5K4FV/mE4h5GbWd0szEKf+9ew=="],
 
-    "@types/node": ["@types/node@22.20.7", "", { "dependencies": { "undici-types": "~6.21.0" } }, "sha512-F/Mcc4pD3YwXQCG50hb8BjB5RmrOere6hge7n2XHf0V8tpkZOVEjwYv9Ql7n0MpMn8Bv7+q12P9w6UHsBm0Sfw=="],
+    "@types/node": ["@types/node@22.20.8", "", { "dependencies": { "undici-types": "~6.21.0" } }, "sha512-HIbu2jGjtyPQptTmB/D/rtGXwdz5ZRxQ9AkMJCT/t7jNNg/+91X+pOBGV9/PC1Qt78QXrnptUfkssoDQyWgsAA=="],
 
     "@types/prop-types": ["@types/prop-types@15.7.15", "", {}, "sha512-F6bEyamV9jKGAFBEmlQnesRPGOQqS2+Uwi0Em15xenOxHaf2hv6L8YCVn3rPdPJOiJfPiCnLIRyvwVaqMY3MIw=="],
 
@@ -570,7 +570,7 @@
 
     "gsap": ["gsap@3.15.1", "", {}, "sha512-63yjWRFWj3QRP1UOuD8kcidCcy3nxb1mMRpwHr/xJRvPfm9GtWOXFAYUiL0ro1fgPq2nY53LR+98pAgy9BumBg=="],
 
-    "hono": ["hono@4.13.23", "", {}, "sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg=="],
+    "hono": ["hono@4.13.24", "", {}, "sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg=="],
 
     "iconv-lite": ["iconv-lite@0.7.3", "", { "dependencies": { "safer-buffer": ">= 2.1.2 < 3.0.0" } }, "sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ=="],
 
@@ -772,7 +772,7 @@
 
     "@visx/vendor/d3-array": ["d3-array@3.2.1", "", { "dependencies": { "internmap": "1 - 2" } }, "sha512-gUY/qeHq/yNqqoCKNq4vtpFLdoCdvyNpWoC/KNjhGbhDuQpAM9sIQQKkXSNpXa9h5KySs/gzm7R88WkUutgwWQ=="],
 
-    "bun-types/@types/node": ["@types/node@26.6.11", "", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ=="],
+    "bun-types/@types/node": ["@types/node@26.6.12", "", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg=="],
 
     "bun-types/undici-types": ["undici-types@8.12.3", "", {}, "sha512-EXE4ydL3S76dFb27UFjNVZHTyv/TLdATj/KUe29ptdcg6qXL48J2tZ3126E5kICj5jn781OR+XlVH1N6Mz8jbA=="],
 
