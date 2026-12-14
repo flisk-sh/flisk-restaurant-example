@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD013 MD033 MD041 -->
 
-[![Uses Flisk CLI](https://img.shields.io/badge/Uses-Flisk%20CLI-blue?style=flat-square&logo=github)](https://github.com/flisk-sh/flisk)
+[![Uses Flisk CLI](https://img.shields.io/badge/Uses-Flisk%20CLI-blue?style=flat-square&logo=github)](https://github.com/flisk-sh/flisk-cli)
 
 <p align="center">
   <img src="docs/readme-hero.svg" alt="Flisk Restaurant Operations Landscape" width="100%">
@@ -15,7 +15,7 @@
   &nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="#demo-walkthrough">Demo Walkthrough</a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="https://github.com/flisk-sh/flisk">Flisk CLI</a>
+  <a href="https://github.com/flisk-sh/flisk-cli">Flisk CLI</a>
 </p>
 
 <br>
@@ -31,7 +31,7 @@ You declare each restaurant service in a compact `service.json`. Flisk discovers
   <img src="docs/readme-marquee.svg" alt="service.json, flisk up, reservations, kitchen, floor, Hono, Vite, Tilt, and Bun" width="100%">
 </p>
 
-> ⭐ **This project runs on [Flisk CLI](https://github.com/flisk-sh/flisk).** If it saves you time, [star flisk on GitHub](https://github.com/flisk-sh/flisk) so other developers can find it.
+> ⭐ **This project runs on [Flisk CLI](https://github.com/flisk-sh/flisk-cli).** If it saves you time, [star flisk on GitHub](https://github.com/flisk-sh/flisk-cli) so other developers can find it.
 
 ## Run It
 
@@ -43,7 +43,7 @@ You declare each restaurant service in a compact `service.json`. Flisk discovers
 - [Docker](https://docs.docker.com/get-docker/) is running.
 - [Tilt](https://docs.tilt.dev/install.html) is installed.
 - [Bun 1.2+](https://bun.sh/docs/installation) is installed.
-- [Flisk CLI](https://github.com/flisk-sh/flisk#installation) is available as `flisk`.
+- [Flisk CLI](https://github.com/flisk-sh/flisk-cli#installation) is available as `flisk`.
 
 ```bash
 git clone https://github.com/flisk-sh/flisk-restaurant-example.git
@@ -184,7 +184,7 @@ bun run typecheck
 <p align="center">
   <a href="https://github.com/flisk-sh">Flisk</a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="https://github.com/flisk-sh/flisk">CLI</a>
+  <a href="https://github.com/flisk-sh/flisk-cli">CLI</a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
   <a href="DEMO_GUIDE.md">Demo Guide</a>
   &nbsp;&nbsp;/&nbsp;&nbsp;
