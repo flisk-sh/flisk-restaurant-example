@@ -25,7 +25,10 @@ jobs:
           node-version: 22
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
       - name: Install Tilt
-        run: curl --proto =https -fsSL https://raw.githubusercontent.com/tilt-dev/tilt/master/scripts/install.sh | bash
+        run: |
+          curl --proto =https -fsSL -o "$RUNNER_TEMP/gel-install.sh" https://raw.githubusercontent.com/tilt-dev/tilt/092543a936d99799363f3cf974f75815eef2307c/scripts/install.sh
+          echo "ec9cc1204685b401984ef18c5b6b8151a2ba7a778d45aebcfacf6a61d5accc1b  $RUNNER_TEMP/gel-install.sh" | shasum -a 256 -c -
+          bash "$RUNNER_TEMP/gel-install.sh"
       - name: Free port 5432
         run: |
           sudo systemctl stop postgresql.socket 'postgresql@*.socket' 2>/dev/null || true
@@ -55,7 +58,10 @@ jobs:
         working-directory: services/guest/reservation-api
         run: bun test --max-concurrency 1
       - name: Install Tilt
-        run: curl --proto =https -fsSL https://raw.githubusercontent.com/tilt-dev/tilt/master/scripts/install.sh | bash
+        run: |
+          curl --proto =https -fsSL -o "$RUNNER_TEMP/gel-install.sh" https://raw.githubusercontent.com/tilt-dev/tilt/092543a936d99799363f3cf974f75815eef2307c/scripts/install.sh
+          echo "ec9cc1204685b401984ef18c5b6b8151a2ba7a778d45aebcfacf6a61d5accc1b  $RUNNER_TEMP/gel-install.sh" | shasum -a 256 -c -
+          bash "$RUNNER_TEMP/gel-install.sh"
       - name: Free port 5432
         run: |
           sudo systemctl stop postgresql.socket 'postgresql@*.socket' 2>/dev/null || true
