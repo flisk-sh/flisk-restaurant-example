@@ -33,7 +33,7 @@ jobs:
           sudo DEBIAN_FRONTEND=noninteractive apt-get remove --purge -y 'postgresql*' >/dev/null 2>&1 || true
           sudo fuser -k 5432/tcp 2>/dev/null || true
       - name: Install Flisk
-        run: npm install --global @flisk-sh/flisk@latest
+        run: npm install --ignore-scripts --global @flisk-sh/flisk@1.4.88
       - name: Generate project configuration
         run: flisk project --yes
       - name: Run flisk doctor
@@ -63,7 +63,7 @@ jobs:
           sudo DEBIAN_FRONTEND=noninteractive apt-get remove --purge -y 'postgresql*' >/dev/null 2>&1 || true
           sudo fuser -k 5432/tcp 2>/dev/null || true
       - name: Install Flisk
-        run: npm install --global @flisk-sh/flisk@latest
+        run: npm install --ignore-scripts --global @flisk-sh/flisk@1.4.88
       - name: Generate project configuration
         run: flisk project --yes
       - name: Start the example and verify real app routes
