@@ -5,6 +5,7 @@
 # TO MODIFY THIS CONFIGURATION:
 # 1. Edit the source generator in: .tilt/topologies/
 # 2. Or update service.json
+# Regenerate with: flisk config regenerate
 #
 # Generation Source: Docker.generate_dockerignore()
 # Service: reservation-api
