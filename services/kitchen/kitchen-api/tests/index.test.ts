@@ -58,3 +58,15 @@ test.skipIf(!databaseUrl)('retrying DONE preserves the ticket completion time', 
     }
   }
 });
+
+// These are refused before any query, so they need no database.
+test.each(['{"status":', 'null', '{}', '{"status":"BURNT"}'])('a ticket update rejects the body %s', async (body) => {
+  const { default: app } = await import('../src/index');
+  const response = await app.fetch(new Request('http://localhost/api/v1/tickets/tkt_1', {
+    method: 'PATCH',
+    headers: { 'content-type': 'application/json' },
+    body,
+  }));
+  expect(response.status).toBe(400);
+  expect((await response.json()).error).toStartWith('status must be one of');
+});

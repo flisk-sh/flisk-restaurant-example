@@ -173,6 +173,7 @@ Each resource is standalone and testable:
 cd services/guest/reservation-api
 bun install
 bun run typecheck
+bun run test
 ```
 
 ---

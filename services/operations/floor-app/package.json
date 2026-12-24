@@ -16,11 +16,14 @@
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
     "@types/bun": "latest",
     "@types/node": "^22.20.8",
     "@types/react": "^18.3.18",
     "@types/react-dom": "^18.3.5",
     "@vitejs/plugin-react": "^4.7.0",
+    "jsdom": "^31.3.0",
     "typescript": "^5.7.2",
     "vite": "^6.4.6",
     "vitest": "^4.1.11"

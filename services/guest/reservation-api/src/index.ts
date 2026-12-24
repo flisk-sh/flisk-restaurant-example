@@ -144,8 +144,8 @@ app.post('/api/v1/reservations/:id/cancel', async (c) => {
 // The table comes from the request, or from the reservation when it already has one.
 app.post('/api/v1/reservations/:id/seat', async (c) => {
   const id = c.req.param('id');
-  const body = await c.req.json<{ tableId?: unknown }>().catch(() => ({}) as { tableId?: unknown });
-  const requestedTable = typeof body.tableId === 'string' ? body.tableId : null;
+  const body = await c.req.json<{ tableId?: unknown } | null>().catch(() => null);
+  const requestedTable = typeof body?.tableId === 'string' ? body.tableId : null;
 
   const result = await sql.begin(async (tx) => {
     const [current] = await tx`select ${reservationColumns} from reservations where id = ${id} for update`;

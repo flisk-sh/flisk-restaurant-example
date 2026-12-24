@@ -119,7 +119,9 @@ app.get('/api/v1/eighty-six', async (c) => {
 
 // Toggle an item on or off the menu. Sending `available` again is idempotent.
 app.patch('/api/v1/menu-items/:id', async (c) => {
-  const { available } = await c.req.json<{ available?: unknown }>();
+  // Malformed JSON and a JSON null both carry no `available`, so they answer 400 like any other bad value.
+  const body = await c.req.json<{ available?: unknown } | null>().catch(() => null);
+  const available = body?.available;
   if (typeof available !== 'boolean') return c.json({ error: 'available must be a boolean' }, 400);
   const [item] = await sql`
     update menu_items set available = ${available} where id = ${c.req.param('id')}
