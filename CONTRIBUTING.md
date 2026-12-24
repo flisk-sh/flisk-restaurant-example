@@ -2,7 +2,7 @@
 
 ## Set up and verify
 
-Install Bun, Docker, Tilt and the Flisk CLI. Run `bun install --frozen-lockfile` and `bun test --max-concurrency 1`. Run `bun run flisk:project`, then `bun run flisk:up` and follow `DEMO_GUIDE.md`. Stop with `flisk down`.
+Install Bun, Docker, Tilt and the Flisk CLI. Run `bun install --frozen-lockfile` and `bun test --max-concurrency 1`, then `bun run --filter '*-app' test` for the frontends. Run `bun run flisk:project`, then `bun run flisk:up` and follow `DEMO_GUIDE.md`. Stop with `flisk down`.
 
 ## Submit a change
 

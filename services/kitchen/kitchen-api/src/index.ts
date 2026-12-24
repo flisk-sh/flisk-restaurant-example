@@ -98,7 +98,9 @@ app.get('/api/v1/tickets', async (c) => {
 });
 
 app.patch('/api/v1/tickets/:id', async (c) => {
-  const { status } = await c.req.json<{ status?: unknown }>();
+  // Malformed JSON and a JSON null both carry no status, so they answer 400 like any other bad value.
+  const body = await c.req.json<{ status?: unknown } | null>().catch(() => null);
+  const status = body?.status;
   if (!TICKET_STATUSES.includes(status as TicketStatus)) {
     return c.json({ error: `status must be one of ${TICKET_STATUSES.join(', ')}` }, 400);
   }
