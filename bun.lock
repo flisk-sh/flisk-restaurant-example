@@ -5,7 +5,7 @@
     "": {
       "name": "flisk-restaurant-example",
       "devDependencies": {
-        "@flisk-sh/flisk": "1.4.89",
+        "@flisk-sh/flisk": "1.4.91",
       },
     },
     "services/guest/reservation-api": {
@@ -220,7 +220,7 @@
 
     "@exodus/bytes": ["@exodus/bytes@1.16.0", "", { "peerDependencies": { "@noble/hashes": "^1.8.0 || ^2.0.0" }, "optionalPeers": ["@noble/hashes"] }, "sha512-IcpW84uEn3N7ETtNZMlxKhfl6Pec8rUNGOTBtWbK1FKhJxIFAptZyVrvVRVBimAJxJCgc3PxepxkdWWG4DVzfA=="],
 
-    "@flisk-sh/flisk": ["@flisk-sh/flisk@1.4.89", "", { "dependencies": { "commander": "^15.0.0" }, "bin": { "flisk": "cli/bin/flisk.js" } }, "sha512-lDf38Nrrb5MI+clWGd0Dw7kJ2IloPb19kLwyyIdncdaCxFrRXjybb9ZVxKpKPBLfNldhahopiqx+2bwJQ/e2nw=="],
+    "@flisk-sh/flisk": ["@flisk-sh/flisk@1.4.91", "", { "dependencies": { "commander": "^15.0.0" }, "bin": { "flisk": "cli/bin/flisk.js" } }, "sha512-mxcWREPhheXljjteKtwTMto0L/8cl3Do8Ct9gD92onqOZToY0THskT5JeTVpU7yGlB2vSCBiwwePto3ZvlVM8g=="],
 
     "@gsap/react": ["@gsap/react@2.1.2", "", { "peerDependencies": { "gsap": "^3.12.5", "react": ">=17" } }, "sha512-JqliybO1837UcgH2hVOM4VO+38APk3ECNrsuSM4MuXp+rbf+/2IG2K1YJiqfTcXQHH7XlA0m3ykniFYstfq0Iw=="],
 
